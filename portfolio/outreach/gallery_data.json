@@ -1,0 +1,176 @@
+{
+    "settings": {
+        "thumbnails": true,
+        "transition": "lg-slide"
+    },
+    "images": [
+        {
+            "original_name": "14.png",
+            "filename": "14.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "16.png",
+            "filename": "16.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "05.png",
+            "filename": "05.webp",
+            "title": "",
+            "caption": "",
+            "width": 1000,
+            "height": 662
+        },
+        {
+            "original_name": "01.png",
+            "filename": "01.webp",
+            "title": "",
+            "caption": "",
+            "width": 1000,
+            "height": 662
+        },
+        {
+            "original_name": "13.png",
+            "filename": "13.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "03.png",
+            "filename": "03.webp",
+            "title": "",
+            "caption": "",
+            "width": 1000,
+            "height": 662
+        },
+        {
+            "original_name": "10.png",
+            "filename": "10.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "12.png",
+            "filename": "12.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "08.png",
+            "filename": "08.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "18.png",
+            "filename": "18.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "20.png",
+            "filename": "20.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1060
+        },
+        {
+            "original_name": "04.png",
+            "filename": "04.webp",
+            "title": "",
+            "caption": "",
+            "width": 1000,
+            "height": 662
+        },
+        {
+            "original_name": "19.png",
+            "filename": "19.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "07.png",
+            "filename": "07.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "15.png",
+            "filename": "15.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "00.png",
+            "filename": "00.webp",
+            "title": "",
+            "caption": "",
+            "width": 1000,
+            "height": 662
+        },
+        {
+            "original_name": "06.png",
+            "filename": "06.webp",
+            "title": "",
+            "caption": "",
+            "width": 1000,
+            "height": 662
+        },
+        {
+            "original_name": "17.png",
+            "filename": "17.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "11.png",
+            "filename": "11.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        },
+        {
+            "original_name": "02.png",
+            "filename": "02.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1200
+        },
+        {
+            "original_name": "09.png",
+            "filename": "09.webp",
+            "title": "",
+            "caption": "",
+            "width": 1600,
+            "height": 1069
+        }
+    ]
+}
