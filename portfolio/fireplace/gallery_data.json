@@ -1,7 +1,7 @@
 {
     "settings": {
         "thumbnails": true,
-        "transition": "lg-slide"
+        "transition": "lg-fade"
     },
     "images": [
         {

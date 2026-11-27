@@ -159,22 +159,18 @@ def inject_html(data):
         }}
         #my-portfolio a.gallery-item:hover img {{ transform: scale(1.05); }}
 
-        /* Dynamic padding configuration for LightGallery captions */
+        /* 1. Forces Lightbox to appear OVER your fixed sidebar */
+        .lg-container {{
+            z-index: 99999 !important; 
+        }}
+
+        /* 2. Dynamic padding configuration for LightGallery captions */
         .lg-outer .lg-img-wrap {{
             padding-bottom: {CAPTION_PADDING_BOTTOM} !important;
         }}
         .lg-outer .lg-sub-html {{
             padding: 15px 25px;
             background: rgba(15, 23, 42, 0.9);
-        }}
-
-        /* Enables smooth drag/scroll behavior for long thumbnail strips */
-        .lg-outer .lg-thumb-outer {{
-            overflow-x: auto !important;
-            scroll-behavior: smooth;
-        }}
-        .lg-outer .lg-thumb {{
-            display: flex !important;
         }}
     </style>
 """

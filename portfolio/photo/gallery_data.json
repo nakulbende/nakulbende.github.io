@@ -10,7 +10,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": "Blue angles @ Cleveland"
+            "caption": "Blue angles @ Cleveland",
+            "exclude": false
         },
         {
             "original_name": "47.png",
@@ -18,7 +19,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "18.png",
@@ -26,7 +28,8 @@
             "width": 1546,
             "height": 1024,
             "title": "Bheembaithka prehistoric rock paints",
-            "caption": "Rock paintings in India from 10,000 BCE"
+            "caption": "Rock paintings in India from 10,000 BCE",
+            "exclude": false
         },
         {
             "original_name": "33.png",
@@ -34,7 +37,8 @@
             "width": 1546,
             "height": 1024,
             "title": "Yosemite",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "19.jpg",
@@ -42,7 +46,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "33.jpg",
@@ -50,7 +55,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "40.png",
@@ -58,7 +64,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "11.jpg",
@@ -66,7 +73,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "32.jpg",
@@ -74,7 +82,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "48.png",
@@ -82,7 +91,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "15.png",
@@ -90,7 +100,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "83.png",
@@ -98,7 +109,8 @@
             "width": 1133,
             "height": 750,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "27.png",
@@ -106,7 +118,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "10.png",
@@ -114,7 +127,8 @@
             "width": 1545,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "102.png",
@@ -122,7 +136,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "35.jpg",
@@ -130,7 +145,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "23.png",
@@ -138,7 +154,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "45.png",
@@ -146,7 +163,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "39.jpg",
@@ -154,7 +172,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "261.png",
@@ -162,7 +181,8 @@
             "width": 660,
             "height": 437,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "0.jpg",
@@ -170,7 +190,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "32.png",
@@ -178,7 +199,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "49.png",
@@ -186,7 +208,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "70.png",
@@ -194,7 +217,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "81.png",
@@ -202,7 +226,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "13.jpg",
@@ -210,7 +235,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "36.jpg",
@@ -218,7 +244,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "28.jpg",
@@ -226,7 +253,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "67.png",
@@ -234,7 +262,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "06.png",
@@ -242,7 +271,8 @@
             "width": 1114,
             "height": 738,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "91.png",
@@ -250,7 +280,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "8.jpg",
@@ -258,7 +289,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "97.png",
@@ -266,7 +298,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "19.png",
@@ -274,7 +307,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "68.png",
@@ -282,7 +316,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "26.png",
@@ -290,7 +325,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "47.jpg",
@@ -298,7 +334,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "100.png",
@@ -306,7 +343,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "88.png",
@@ -314,7 +352,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "99.png",
@@ -322,7 +361,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "35.png",
@@ -330,7 +370,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "40.jpg",
@@ -338,7 +379,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "16.png",
@@ -346,7 +388,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "27.jpg",
@@ -354,7 +397,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "09.png",
@@ -362,7 +406,8 @@
             "width": 1545,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "60.png",
@@ -370,7 +415,8 @@
             "width": 1545,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "03.png",
@@ -378,7 +424,8 @@
             "width": 1366,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "69.png",
@@ -386,7 +433,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "260.png",
@@ -394,7 +442,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "85.png",
@@ -402,7 +451,8 @@
             "width": 1545,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "04.png",
@@ -410,7 +460,8 @@
             "width": 1366,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "96.png",
@@ -418,7 +469,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "02.png",
@@ -426,7 +478,8 @@
             "width": 1366,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "38.jpg",
@@ -434,7 +487,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "46.png",
@@ -442,7 +496,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "34.png",
@@ -450,7 +505,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "86.png",
@@ -458,7 +514,8 @@
             "width": 1545,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "37.jpg",
@@ -466,7 +523,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "90.png",
@@ -474,7 +532,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "21.jpg",
@@ -482,7 +541,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "15.jpg",
@@ -490,7 +550,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "103.png",
@@ -498,7 +559,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "00.png",
@@ -506,7 +568,8 @@
             "width": 1500,
             "height": 665,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "109.png",
@@ -514,7 +577,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "51.jpg",
@@ -522,7 +586,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "08.png",
@@ -530,7 +595,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "28.png",
@@ -538,7 +604,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "66.png",
@@ -546,7 +613,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "107.png",
@@ -554,7 +622,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "01.png",
@@ -562,7 +631,8 @@
             "width": 1366,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "72.png",
@@ -570,7 +640,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "64.png",
@@ -578,7 +649,8 @@
             "width": 1545,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "73.png",
@@ -586,7 +658,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "105.png",
@@ -594,7 +667,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "87.png",
@@ -602,7 +676,8 @@
             "width": 1545,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "262.png",
@@ -610,7 +685,8 @@
             "width": 660,
             "height": 437,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "71.png",
@@ -618,7 +694,8 @@
             "width": 660,
             "height": 437,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "110.png",
@@ -626,7 +703,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "263.png",
@@ -634,7 +712,8 @@
             "width": 660,
             "height": 437,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "94.png",
@@ -642,7 +721,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "13.png",
@@ -650,7 +730,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "61.png",
@@ -658,7 +739,8 @@
             "width": 1545,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "24.png",
@@ -666,7 +748,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "93.png",
@@ -674,7 +757,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "98.png",
@@ -682,7 +766,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "106.png",
@@ -690,7 +775,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "38.png",
@@ -698,7 +784,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "20.png",
@@ -706,7 +793,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "29.png",
@@ -714,7 +802,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "22.png",
@@ -722,7 +811,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "108.png",
@@ -730,7 +820,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "25.png",
@@ -738,7 +829,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "63.png",
@@ -746,7 +838,8 @@
             "width": 1545,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "07.png",
@@ -754,7 +847,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "112.png",
@@ -762,7 +856,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "39.png",
@@ -770,7 +865,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "21.png",
@@ -778,7 +874,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "14.png",
@@ -786,7 +883,8 @@
             "width": 660,
             "height": 437,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "89.png",
@@ -794,7 +892,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "95.png",
@@ -802,7 +901,8 @@
             "width": 1547,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "65.png",
@@ -810,7 +910,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "05.png",
@@ -818,7 +919,8 @@
             "width": 1366,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "46.jpg",
@@ -826,7 +928,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "17.png",
@@ -834,7 +937,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "6.jpg",
@@ -842,7 +946,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "59.png",
@@ -850,7 +955,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "62.png",
@@ -858,7 +964,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "84.png",
@@ -866,7 +973,8 @@
             "width": 1545,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "104.png",
@@ -874,7 +982,8 @@
             "width": 1546,
             "height": 1024,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "43.jpg",
@@ -882,7 +991,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         },
         {
             "original_name": "12.jpg",
@@ -890,7 +1000,8 @@
             "width": 1000,
             "height": 662,
             "title": "",
-            "caption": ""
+            "caption": "",
+            "exclude": false
         }
     ]
 }
